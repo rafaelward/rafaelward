@@ -1,29 +1,52 @@
-## Rafael Ward Cury
+<h1 align="center">Rafael Ward Cury</h1>
+<p align="center"><b>AI Systems Engineer · Founder of <a href="https://lumantir.com">Lumantir</a></b><br>
+I build products where AI does real work in production, every day. São Paulo, Brazil.</p>
 
-**AI Systems Engineer · Founder of [Lumantir](https://lumantir.com)** · São Paulo, Brazil
+<p align="center">
+<a href="https://lumantir.com"><img alt="World risk, live" src="https://lumantir.com/badge/world-risk.svg"></a>
+<a href="https://lumantir.com"><img alt="Ships live" src="https://lumantir.com/badge/ships-live.svg"></a>
+<a href="https://lumantir.com"><img alt="Countries in conflict" src="https://lumantir.com/badge/conflicts.svg"></a>
+</p>
+<p align="center"><sub>Live numbers from Lumantir, updated every few minutes, right on this page.</sub></p>
 
-I put AI to work in production, every day: agents and automations that run on their own, on sites I built and run, used by thousands of people.
+---
 
-### What I build
+### 6 sites in production, built and run by one person with a team of AI agents
 
-| | |
-|---|---|
-| **[Lumantir](https://lumantir.com)** | The whole world, live: ships, aircraft, conflicts, markets and the internet on one globe, plus forecasts that are stamped and checked later. Open tools at [github.com/lumantir](https://github.com/lumantir). |
-| **[MeuRetro](https://meuretro.com.br)** | Catalog and community for game collectors: 107k+ games, 1,200+ collectors, Android app, members club, shops and payments. |
-| **[PreçoGames](https://precogames.com.br)** | Game price comparison that tells you if a deal is worth it. |
-| **[TCGPreço](https://tcgpreco.com.br)** | Trading card prices in Brazilian reais. |
-| **[noticiadegame](https://noticiadegame.com)** | Games news with automated publishing. |
+| | What it is | In numbers |
+|---|---|---|
+| **[Lumantir](https://lumantir.com)** | The whole world, live on one globe: ships, aircraft, conflicts, markets, disasters and the internet, plus forecasts that are stamped and checked later. AI agents can ask it directly. | 30k+ ships and thousands of aircraft tracked live · 3 languages · 12 open-source tools |
+| **[MeuRetro](https://meuretro.com.br)** | Catalog and community for retro game collectors, with an Android app, members club, shop tools and payments. | 107k+ games · 1,200+ collectors |
+| **[PreçoGames](https://precogames.com.br)** | Game price tracker: daily collection from marketplaces and digital stores, an AI judge that checks every listing, market value with history. | 12k+ indexed pages |
+| **[noticiadegame](https://noticiadegame.com)** | Games news written, reviewed and published by automation, with daily social posts. | fully automated |
+| **[TCGPreço](https://tcgpreco.com.br)** | Trading card prices in Brazilian reais. | |
+| **[rafacriou.com](https://rafacriou.com)** | Portfolio. | |
 
-### How I use AI
-
-- **Where it solves the problem, never unchecked:** every output goes through automatic checks before it reaches anyone.
-- **Cost under control:** open models when they are enough, frontier models when they are needed.
-- **From prototype to production:** Node.js and Python, databases with millions of rows, Linux servers, queues, caching, monitoring and bot protection.
-
-### Lumantir open tools
-
-[Claude plugin](https://github.com/lumantir/claude-plugin) · [Python SDK](https://github.com/lumantir/lumantir-py) · [JavaScript SDK](https://github.com/lumantir/lumantir-js) · [VS Code](https://github.com/lumantir/vscode-lumantir) · [Raycast](https://github.com/lumantir/raycast-lumantir) · [Obsidian](https://github.com/lumantir/obsidian-lumantir) · [Home Assistant](https://github.com/lumantir/home-assistant-lumantir) · [Live badges](https://github.com/lumantir/badges)
+### Open source and published packages
 
 <p>
-<a href="https://www.linkedin.com/in/rafaelward">LinkedIn</a> · <a href="https://rafacriou.com">rafacriou.com</a> · <a href="https://www.instagram.com/rafa.criou">Instagram</a> · <a href="https://lumantir.com">lumantir.com</a>
+<a href="https://pypi.org/project/lumantir/"><img alt="PyPI" src="https://img.shields.io/pypi/v/lumantir?label=PyPI&color=F0A019&labelColor=0F0E0D"></a>
+<a href="https://www.npmjs.com/package/lumantir"><img alt="npm" src="https://img.shields.io/npm/v/lumantir?label=npm&color=F0A019&labelColor=0F0E0D"></a>
+<a href="https://marketplace.visualstudio.com/items?itemName=lumantir.vscode-lumantir"><img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-Lumantir-F0A019?labelColor=0F0E0D"></a>
+<a href="https://github.com/lumantir"><img alt="GitHub org" src="https://img.shields.io/badge/github-lumantir-F0A019?labelColor=0F0E0D"></a>
+</p>
+
+[Claude plugin](https://github.com/lumantir/claude-plugin) · [Python SDK](https://github.com/lumantir/lumantir-py) · [JavaScript SDK](https://github.com/lumantir/lumantir-js) · [VS Code](https://github.com/lumantir/vscode-lumantir) · [Raycast](https://github.com/lumantir/raycast-lumantir) · [Obsidian](https://github.com/lumantir/obsidian-lumantir) · [Home Assistant](https://github.com/lumantir/home-assistant-lumantir) · [Live badges](https://github.com/lumantir/badges) · [Embeddable widget](https://github.com/lumantir/widget) · [Weekly report action](https://github.com/lumantir/weekly-report-action)
+
+### How I work
+
+- **AI where it solves the problem, never unchecked.** Every output goes through automatic checks before it reaches anyone: no invented numbers, no copied text.
+- **Cost under control.** Open models when they are enough, frontier models when they are needed.
+- **Agents as a team.** Coding agents operate servers, databases and releases with me, always with a plan, a rehearsal, a backup and a way back.
+- **From prototype to production.** Python, TypeScript, Node.js, Next.js, Linux, nginx, MariaDB, Cloudflare Workers, queues, caching, monitoring and bot protection.
+
+### Before tech
+
+Events and brands: I created the Festival da Grande Obra, the Conferência do Iluminismo Científico and the Loja Jogo Antigo, where it all started.
+
+---
+
+<p align="center">
+<a href="https://www.linkedin.com/in/rafaelward">LinkedIn</a> · <a href="https://rafacriou.com">rafacriou.com</a> · <a href="https://www.instagram.com/rafa.criou">Instagram</a> · <a href="https://x.com/Lumantir">X</a> · <a href="https://lumantir.com">lumantir.com</a><br>
+<sub>Open to projects in applied AI, automation and full-stack product.</sub>
 </p>
