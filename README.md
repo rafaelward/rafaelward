@@ -15,7 +15,7 @@ I build products where AI does real work in production, every day. São Paulo, B
 
 | | What it is | In numbers |
 |---|---|---|
-| **[Lumantir](https://lumantir.com)** | The whole world, live on one globe: ships, aircraft, conflicts, markets, disasters and the internet, plus forecasts that are stamped and checked later. AI agents can ask it directly. | 30k+ ships and thousands of aircraft tracked live · 3 languages · 12 open-source tools |
+| **[Lumantir](https://lumantir.com)** | The whole world, live on one globe: ships, aircraft, conflicts, markets, disasters and the internet, plus forecasts that are stamped and checked later. AI agents can ask it directly. | 30k+ ships and thousands of aircraft tracked live · 3 languages · 17 open-source projects |
 | **[MeuRetro](https://meuretro.com.br)** | Catalog and community for retro game collectors, with an Android app, members club, shop tools and payments. | 107k+ games · 1,200+ collectors |
 | **[PreçoGames](https://precogames.com.br)** | Game price tracker: daily collection from marketplaces and digital stores, an AI judge that checks every listing, market value with history. | 12k+ indexed pages |
 | **[noticiadegame](https://noticiadegame.com)** | Games news written, reviewed and published by automation, with daily social posts. | fully automated |
@@ -32,6 +32,18 @@ I build products where AI does real work in production, every day. São Paulo, B
 </p>
 
 [Claude plugin](https://github.com/lumantir/claude-plugin) · [Python SDK](https://github.com/lumantir/lumantir-py) · [JavaScript SDK](https://github.com/lumantir/lumantir-js) · [VS Code](https://github.com/lumantir/vscode-lumantir) · [Raycast](https://github.com/lumantir/raycast-lumantir) · [Obsidian](https://github.com/lumantir/obsidian-lumantir) · [Home Assistant](https://github.com/lumantir/home-assistant-lumantir) · [Live badges](https://github.com/lumantir/badges) · [Embeddable widget](https://github.com/lumantir/widget) · [Weekly report action](https://github.com/lumantir/weekly-report-action)
+
+### Keep control of your AI
+
+Five open-source projects for institutions that use AI and still want to own their data, their decisions and their memory. MIT-licensed, running on your own machine, each with a manifesto, a thesis and a paper.
+
+| | Project | What it does | Get it |
+|---|---|---|---|
+| 🎭 | **[VelumOS](https://github.com/lumantir/velumos)** | Use AI on sensitive spreadsheets without sending identities. The AI sees only codes; names come back only on your screen. | [![PyPI](https://img.shields.io/pypi/v/velumos?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/velumos/) |
+| 🏛️ | **[Dominium](https://github.com/lumantir/dominium)** | Who owns your AI: data, route, machine, exit and control. A Claude skill that reviews an AI plan and returns a scorecard and a 30/90/180-day plan. | [![Claude skill](https://img.shields.io/badge/Claude-skill-F0A019?labelColor=0F0E0D)](https://github.com/lumantir/dominium/releases/latest) |
+| 🛡️ | **[Capistrum](https://github.com/lumantir/capistrum)** | No blank power of attorney. A permission firewall between an AI agent and its MCP tools. | [![PyPI](https://img.shields.io/pypi/v/capistrum?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/capistrum/) |
+| 🧾 | **[Probum](https://github.com/lumantir/probum)** | A verifiable receipt for every AI answer used in a decision: signed, hash-chained, checkable by anyone. | [![PyPI](https://img.shields.io/pypi/v/probum?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/probum/) |
+| 🗂️ | **[Archivum](https://github.com/lumantir/archivum)** | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time. | [![PyPI](https://img.shields.io/pypi/v/archivum-ai?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/archivum-ai/) |
 
 ### How I work
 
