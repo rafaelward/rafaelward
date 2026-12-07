@@ -15,7 +15,7 @@ I build products where AI does real work in production, every day. São Paulo, B
 
 | | What it is | In numbers |
 |---|---|---|
-| **[Lumantir](https://lumantir.com)** | The whole world, live on one globe: ships, aircraft, conflicts, markets, disasters and the internet, plus forecasts that are stamped and checked later. AI agents can ask it directly. | 30k+ ships and thousands of aircraft tracked live · 3 languages · 17 open-source projects |
+| **[Lumantir](https://lumantir.com)** | The whole world, live on one globe: ships, aircraft, conflicts, markets, disasters and the internet, plus forecasts that are stamped and checked later. AI agents can ask it directly. | 30k+ ships and thousands of aircraft tracked live · 3 languages · 18 open-source projects |
 | **[MeuRetro](https://meuretro.com.br)** | Catalog and community for retro game collectors, with an Android app, members club, shop tools and payments. | 107k+ games · 1,200+ collectors |
 | **[PreçoGames](https://precogames.com.br)** | Game price tracker: daily collection from marketplaces and digital stores, an AI judge that checks every listing, market value with history. | 12k+ indexed pages |
 | **[noticiadegame](https://noticiadegame.com)** | Games news written, reviewed and published by automation, with daily social posts. | fully automated |
@@ -35,7 +35,7 @@ I build products where AI does real work in production, every day. São Paulo, B
 
 ### Keep control of your AI
 
-Five open-source projects for institutions that use AI and still want to own their data, their decisions and their memory. MIT-licensed, running on your own machine, each with a manifesto, a thesis and a paper.
+Six open-source projects for people and institutions that use AI and still want to own their data, their decisions, their memory and their browser. MIT-licensed, running on your own machine, each with a manifesto.
 
 | | Project | What it does | Get it |
 |---|---|---|---|
@@ -44,6 +44,7 @@ Five open-source projects for institutions that use AI and still want to own the
 | 🛡️ | **[Capistrum](https://github.com/lumantir/capistrum)** | No blank power of attorney. A permission firewall between an AI agent and its MCP tools. | [![PyPI](https://img.shields.io/pypi/v/capistrum?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/capistrum/) |
 | 🧾 | **[Probum](https://github.com/lumantir/probum)** | A verifiable receipt for every AI answer used in a decision: signed, hash-chained, checkable by anyone. | [![PyPI](https://img.shields.io/pypi/v/probum?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/probum/) |
 | 🗂️ | **[Archivum](https://github.com/lumantir/archivum)** | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time. | [![PyPI](https://img.shields.io/pypi/v/archivum-ai?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/archivum-ai/) |
+| 🧭 | **[Tutela](https://github.com/lumantir/tutela)** | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click. | [![PyPI](https://img.shields.io/pypi/v/tutela?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/tutela/) |
 
 ### How I work
 
