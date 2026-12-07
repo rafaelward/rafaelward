@@ -48,9 +48,9 @@ Six open-source projects for people and institutions that use AI and still want 
 
 ### Also for DeepSeek Harness
 
-| | Plugin | What it does | Get it |
+| | Tool | What it does | Get it |
 |---|---|---|---|
-| 🎨 | **[Pictor](https://github.com/lumantir/pictor)** | Canva inside DeepSeek Harness: the AI designs, you approve. Create, edit and export designs in your Canva account; changes to an existing design wait for your yes. | `dsh plugin add github:lumantir/pictor` |
+| 🎨 | **[Pigmentum](https://github.com/lumantir/pigmentum)** | Let any AI use Canva. You approve. A guard between any AI client and your Canva account: saving, deleting pages, commenting and publishing wait for your yes, with export limits and a journal. | `pip install pigmentum` |
 ### How I work
 
 - **AI where it solves the problem, never unchecked.** Every output goes through automatic checks before it reaches anyone: no invented numbers, no copied text.
