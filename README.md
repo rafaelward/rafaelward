@@ -46,7 +46,7 @@ Six open-source projects for people and institutions that use AI and still want 
 | 🗂️ | **[Archivum](https://github.com/lumantir/archivum)** | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time. | [![PyPI](https://img.shields.io/pypi/v/archivum-ai?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/archivum-ai/) |
 | 🧭 | **[Tutela](https://github.com/lumantir/tutela)** | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click. | [![PyPI](https://img.shields.io/pypi/v/tutela?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/tutela/) |
 
-### Also for DeepSeek Harness
+### Let any AI use Canva
 
 | | Tool | What it does | Get it |
 |---|---|---|---|
