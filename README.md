@@ -35,7 +35,7 @@ I build products where AI does real work in production, every day. São Paulo, B
 
 ### Keep control of your AI
 
-Six open-source projects for people and institutions that use AI and still want to own their data, their decisions, their memory and their browser. MIT-licensed, running on your own machine, each with a manifesto.
+Seven open-source projects for people and institutions that use AI and still want to own their data, their decisions, their memory, their browser and their designs. MIT-licensed, running on your own machine, each with a manifesto.
 
 | | Project | What it does | Get it |
 |---|---|---|---|
@@ -45,12 +45,10 @@ Six open-source projects for people and institutions that use AI and still want 
 | 🧾 | **[Probum](https://github.com/lumantir/probum)** | A verifiable receipt for every AI answer used in a decision: signed, hash-chained, checkable by anyone. | [![PyPI](https://img.shields.io/pypi/v/probum?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/probum/) |
 | 🗂️ | **[Archivum](https://github.com/lumantir/archivum)** | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time. | [![PyPI](https://img.shields.io/pypi/v/archivum-ai?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/archivum-ai/) |
 | 🧭 | **[Tutela](https://github.com/lumantir/tutela)** | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click. | [![PyPI](https://img.shields.io/pypi/v/tutela?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/tutela/) |
-
-### Let any AI use Canva
-
-| | Tool | What it does | Get it |
-|---|---|---|---|
 | 🎨 | **[Pigmentum](https://github.com/lumantir/pigmentum)** | Let any AI use Canva. You approve. A guard between any AI client and your Canva account: saving, deleting pages, commenting and publishing wait for your yes, with export limits and a journal. | `pip install pigmentum` |
+
+<p align="center"><a href="https://lumantir.com/en/donate/"><img alt="Donate to Lumantir" src="https://img.shields.io/badge/Donate-support_the_work-F0A019?labelColor=0F0E0D&style=for-the-badge"></a></p>
+
 ### How I work
 
 - **AI where it solves the problem, never unchecked.** Every output goes through automatic checks before it reaches anyone: no invented numbers, no copied text.
