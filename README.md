@@ -15,7 +15,7 @@ I build products where AI does real work in production, every day. São Paulo, B
 
 | | What it is | In numbers |
 |---|---|---|
-| **[Lumantir](https://lumantir.com)** | The whole world, live on one globe: ships, aircraft, conflicts, markets, disasters and the internet, plus forecasts that are stamped and checked later. AI agents can ask it directly. | 30k+ ships and thousands of aircraft tracked live · 3 languages · 18 open-source projects |
+| **[Lumantir](https://lumantir.com)** | The whole world, live on one globe: ships, aircraft, conflicts, markets, disasters and the internet, plus forecasts that are stamped and checked later. AI agents can ask it directly. | 30k+ ships and thousands of aircraft tracked live · 3 languages · 19 open-source projects |
 | **[MeuRetro](https://meuretro.com.br)** | Catalog and community for retro game collectors, with an Android app, members club, shop tools and payments. | 107k+ games · 1,200+ collectors |
 | **[PreçoGames](https://precogames.com.br)** | Game price tracker: daily collection from marketplaces and digital stores, an AI judge that checks every listing, market value with history. | 12k+ indexed pages |
 | **[noticiadegame](https://noticiadegame.com)** | Games news written, reviewed and published by automation, with daily social posts. | fully automated |
@@ -46,6 +46,11 @@ Six open-source projects for people and institutions that use AI and still want 
 | 🗂️ | **[Archivum](https://github.com/lumantir/archivum)** | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time. | [![PyPI](https://img.shields.io/pypi/v/archivum-ai?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/archivum-ai/) |
 | 🧭 | **[Tutela](https://github.com/lumantir/tutela)** | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click. | [![PyPI](https://img.shields.io/pypi/v/tutela?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/tutela/) |
 
+### Also for DeepSeek Harness
+
+| | Plugin | What it does | Get it |
+|---|---|---|---|
+| 🎨 | **[Pictor](https://github.com/lumantir/pictor)** | Canva inside DeepSeek Harness: the AI designs, you approve. Create, edit and export designs in your Canva account; changes to an existing design wait for your yes. | `dsh plugin add github:lumantir/pictor` |
 ### How I work
 
 - **AI where it solves the problem, never unchecked.** Every output goes through automatic checks before it reaches anyone: no invented numbers, no copied text.
