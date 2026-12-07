@@ -47,7 +47,7 @@ Seven open-source projects for people and institutions that use AI and still wan
 | 🧭 | **[Tutela](https://github.com/lumantir/tutela)** | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click. | [![PyPI](https://img.shields.io/pypi/v/tutela?label=PyPI&color=F0A019&labelColor=0F0E0D)](https://pypi.org/project/tutela/) |
 | 🎨 | **[Pigmentum](https://github.com/lumantir/pigmentum)** | Let any AI use Canva. You approve. A guard between any AI client and your Canva account: saving, deleting pages, commenting and publishing wait for your yes, with export limits and a journal. | `pip install pigmentum` |
 
-<p align="center"><a href="https://lumantir.com/en/donate/"><img alt="Donate to Lumantir" src="https://img.shields.io/badge/Donate-support_the_work-F0A019?labelColor=0F0E0D&style=for-the-badge"></a></p>
+<p align="center"><a href="https://lumantir.com/en/donate/"><img alt="Support Lumantir: built by one person. Donate at lumantir.com/en/donate" src="https://raw.githubusercontent.com/lumantir/.github/main/assets/support.svg" width="720"></a></p>
 
 ### How I work
 
